@@ -10,7 +10,6 @@ Desafio 2: Controle de estacionamento com React
 Front-end de um sistema de controle de estacionamento para condomínio, refeito com React.
 O visual e as regras continuam os mesmos. O que muda é a forma de construir, usando componentes, estado e rotas.
 
-**Site publicado:** COLE AQUI O LINK DO GITHUB PAGES
 
 ## Telas (rotas)
 
@@ -79,6 +78,9 @@ Pré-requisito: ter o [Node.js](https://nodejs.org) 18 ou mais recente instalado
 5. **Abra no navegador** o endereço que aparece no terminal (normalmente `http://localhost:5173`).
 6. **Para ver o `console.log`**, aperte F12 no navegador e abra a aba **Console**.
 7. **Para parar**, aperte **Ctrl + C** no terminal.
+
+   ## Acesso pelo link
+   O projeto também pode ser acessado via link: https://nicolegall.github.io/controle-estacionamento-desafio2/#/
 
 ## Tecnologias
 
